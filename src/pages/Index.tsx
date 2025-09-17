@@ -48,12 +48,7 @@ const Index = () => {
             </p>
           </div>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <Link to="/dashboard">
-              <Button size="lg" className="min-w-[200px]">
-                <Activity className="mr-2 h-5 w-5" />
-                View Dashboard
-              </Button>
-            </Link>
+          
             <Link to="/signup">
               <Button variant="outline" size="lg" className="min-w-[200px]">
                 <Shield className="mr-2 h-5 w-5" />
@@ -132,11 +127,6 @@ const Index = () => {
               <Link to="/signup">
                 <Button variant="secondary" size="lg" className="min-w-[200px]">
                   Start Free Trial
-                </Button>
-              </Link>
-              <Link to="/dashboard">
-                <Button variant="outline" size="lg" className="min-w-[200px] border-primary-foreground text-primary-foreground hover:bg-primary-foreground hover:text-primary">
-                  View Demo
                 </Button>
               </Link>
             </CardContent>
